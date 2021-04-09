@@ -15,3 +15,11 @@
 * **Weapon Loss Upon Death** - Whether the weapon is back to the default when killed. (Default: Keep Weapon)
 
 # Prices
+* **Power Price** - The price to turn on the power. (Default: 5000)
+* **Mystery Box Price** - The price to open the mystery box. (Default: 950)
+* **Quick Revive Price** - The price to buy the Quick Revive Perk (Default: 1500)
+* **Stamin Up Price** - The price to buy the Stamin Up Perk (Default: 2000)
+* **Juggernog Price** - The price to buy the Quick Revive Perk (Default: 2500)
+* **Electric Cherry Price** - The price to buy the Electric Cherry Perk (Default: 2000)
+
+
