@@ -17,9 +17,13 @@
 # Prices
 * **Power Price** - The price to turn on the power. (Default: 5000)
 * **Mystery Box Price** - The price to open the mystery box. (Default: 950)
-* **Quick Revive Price** - The price to buy the Quick Revive Perk (Default: 1500)
-* **Stamin Up Price** - The price to buy the Stamin Up Perk (Default: 2000)
-* **Juggernog Price** - The price to buy the Quick Revive Perk (Default: 2500)
-* **Electric Cherry Price** - The price to buy the Electric Cherry Perk (Default: 2000)
+* **Quick Revive Price** - The price to buy the Quick Revive Perk. (Default: 1500)
+* **Stamin Up Price** - The price to buy the Stamin Up Perk. (Default: 2000)
+* **Juggernog Price** - The price to buy the Quick Revive Perk. (Default: 2500)
+* **Electric Cherry Price** - The price to buy the Electric Cherry Perk. (Default: 2000)
+* **Trap Price** - The price to activate the trap. (Default: 1500)
+* **Pack A Punch Price** - The price to upgrade your weapon. (Default: 5000)
+* **Challenge Machine Price** - The price to activate a challenge from the machine. (Default: 600)
 
-
+# Easter Egg
+* **Soul Box Kill Limit** - The amount of kills it takes to fill the soul box. (Default: 5)
