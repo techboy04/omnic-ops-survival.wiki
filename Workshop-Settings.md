@@ -1,9 +1,3 @@
-![](https://i.imgur.com/9chk3v8.png)
-
-![](https://i.imgur.com/1hB0T0I.png)
-
-![](https://i.imgur.com/jupW8jc.png)
-
 # General Settings
 * **Challenge Start Timer** - How long the challenges will be active in seconds (Default: 100)
 * **Enable Special Waves** - Whether Special Waves be active or not. Special Waves occur every 5 waves. (Default: On)
