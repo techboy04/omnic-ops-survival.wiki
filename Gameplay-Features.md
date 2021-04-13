@@ -25,3 +25,11 @@ Points Range: # - #
 
 # Mysterybox
 The mystery box contains a random list of heroes/weapons to get. The mystery box costs 950 points or whatever is specified.
+As of version 1.0, the mysterybox has only one location and will not move.
+The teddy bear is replaced by the character you are playing as saying Sorry.
+
+# Perks
+There are a total of 4 perks in the map.
+* Quick Revive - When you die, instead of 30 seconds, you respawn in 5 seconds.
+* Electric Cherry - Freeze enemies around you when you reload.
+* Staminup - Increase your walk speed by 50%
