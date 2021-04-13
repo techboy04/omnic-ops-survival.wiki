@@ -1,0 +1,18 @@
+This page will show you what is featured in this gamemode.
+
+# Challenge Station
+The challenge station is featured on every map.
+The challenge station costs 600 points or whatever points specified in the Workshop Settings.
+One person may start a challenge that will activate publicly.
+The challenge will activate for a certain period of time.
+There is a list of a few challenges that will be randomly chosen each time it is activated.
+* Get a kill while crouching - Crouch and get an elimination
+* Get a critical kill - Get a critical kill, usually a headshot
+* Get a kill within a certain area - Get an elimination in the specified marked area
+Everytime you do the challenge, you gain a point, the higher the points, the further of the reward tiers you may get.
+* Common
+> Rewards you may get:
+> Point limit
+* Uncommon
+* Epic
+* Legendary
