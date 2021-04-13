@@ -34,6 +34,7 @@ There are a total of 4 perks on the map.
 * Electric Cherry - Freeze enemies around you when you reload.
 * Staminup - Increase your walk speed by 50%
 * Juggernog - Increase your health by 150%
+* Pack A Punch - Upgrades your weapon with double ammo and double damage. This perk wears off when you get a new weapon or die if the death cause is set to **Back to Starter** instead of the default **Keep Weapon**.
 
 **SOLO ONLY PERK**
 * Self Revives - Your respawn time is set to 5 seconds instead of 30. During that time period, if your entire team dies, self revives will prevent the game from ending.
@@ -57,3 +58,9 @@ Special waves contain many different changes into gameplay within the wave.
 # Enemies
 Enemies at the start will be 5 but after the first wave, more enemies will spawn increasing the difficulty
 Every wave the enemies health will increase as well as the amount that spawns and the damage dealt
+
+# Points
+You gain points for every damage and kill. Every damage gives you 10 points and every kill gives you 150 points. With this, some heroes/weapons have a better advantage than others.
+
+# Barrier
+Every map has a barrier, if you are outside the barrier you have 5 seconds to return back or else you will be killed. Death will count against your self-revives if you have one.
