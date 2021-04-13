@@ -11,8 +11,8 @@ There is a list of a few challenges that will be randomly chosen each time it is
 * Get a kill within a certain area - Get an elimination in the specified marked area
 Everytime you do the challenge, you gain a point, the higher the points, the further of the reward tiers you may get.
 * Common
-> Rewards you may get:
-> Point limit
+Rewards you may get:
+Point limit
 * Uncommon
 * Epic
 * Legendary
