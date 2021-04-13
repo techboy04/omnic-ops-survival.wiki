@@ -34,6 +34,7 @@ There are a total of 4 perks on the map.
 * Electric Cherry - Freeze enemies around you when you reload.
 * Staminup - Increase your walk speed by 50%
 * Juggernog - Increase your health by 150%
+
 **SOLO ONLY PERK**
 * Self Revives - Your respawn time is set to 5 seconds instead of 30. During that time period, if your entire team dies, self revives will prevent the game from ending.
 
