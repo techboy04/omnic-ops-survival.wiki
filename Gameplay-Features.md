@@ -25,11 +25,19 @@ Points Range: # - #
 
 # Mysterybox
 The mystery box contains a random list of heroes/weapons to get. The mystery box costs 950 points or whatever is specified.
-As of version 1.0, the mysterybox has only one location and will not move.
+As of version 1.0, the mystery box has only one location and will not move.
 The teddy bear is replaced by the character you are playing as saying Sorry.
 
 # Perks
-There are a total of 4 perks in the map.
-* Quick Revive - When you die, instead of 30 seconds, you respawn in 5 seconds.
+There are a total of 4 perks on the map.
+* Quick Revive - Your health will regenerate every few seconds.
 * Electric Cherry - Freeze enemies around you when you reload.
 * Staminup - Increase your walk speed by 50%
+* Juggernog - Increase your health by 150%
+**SOLO ONLY PERK**
+* Self Revives - Your respawn time is set to 5 seconds instead of 30. During that time period, if your entire team dies, self revives will prevent the game from ending.
+
+# Deaths
+If you die, you lose your last bought perk (or your entire perk selection depending on the setting), and if you have a self revive, you will automatically use up the self revive. When you respawn you are immune for 10 seconds.
+
+# Powerups
