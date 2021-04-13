@@ -41,3 +41,8 @@ There are a total of 4 perks on the map.
 If you die, you lose your last bought perk (or your entire perk selection depending on the setting), and if you have a self revive, you will automatically use up the self revive. When you respawn you are immune for 10 seconds.
 
 # Powerups
+Powerups are obtainable at the Challenge station or randomly
+* Deathmachine - Unlimited ammo
+* God mode - No damage from enemies
+* Firesale - Box prices change from their set price to 10 points
+* Freezer - All enemies are frozen
