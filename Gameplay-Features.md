@@ -42,8 +42,18 @@ There are a total of 4 perks on the map.
 If you die, you lose your last bought perk (or your entire perk selection depending on the setting), and if you have a self revive, you will automatically use up the self revive. When you respawn you are immune for 10 seconds.
 
 # Powerups
-Powerups are obtainable at the Challenge station or randomly
+Powerups are obtainable at the Challenge station or randomly. When picked up will activate for a certain amount of time, by default, 60 seconds.
 * Deathmachine - Unlimited ammo
 * God mode - No damage from enemies
 * Firesale - Box prices change from their set price to 10 points
 * Freezer - All enemies are frozen
+
+# Special Waves
+Special waves contain many different changes into gameplay within the wave.
+* Defuse the bomb - Find and defuse the bomb before the wave ends or the time runs out
+* Low Gravity - All players and enemies get their gravity reduced
+* Disable Purchases - All buyable stations including perks, power, mystery box, challenge station, etc. will be disabled within the round
+
+# Enemies
+Enemies at the start will be 5 but after the first wave, more enemies will spawn increasing the difficulty
+Every wave the enemies health will increase as well as the amount that spawns and the damage dealt
