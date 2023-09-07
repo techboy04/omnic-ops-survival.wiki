@@ -7,6 +7,9 @@
 * **Starting Points** - Starting points at the beginning of the game. (Default: 0)
 * **Wave Limit** - Specify the wave limit that ends the game, setting the value to 0 will disable. (Default: 0)
 * **Weapon Loss Upon Death** - Whether the weapon is back to the default when killed. (Default: Keep Weapon)
+* **Pack A Punch Max Level** - Set the maximum levels to upgrade your weapon. (Default: 5)
+* **Perk Max Level** - Set the maximum levels of the perks. (Default: 5)
+* **Require Interact for Revive** - Determine whether or not to require the Interact button to revive. (Default: True)
 
 # Prices
 * **Power Price** - The price to turn on the power. (Default: 5000)
@@ -15,7 +18,6 @@
 * **Stamin Up Price** - The price to buy the Stamin Up Perk. (Default: 2000)
 * **Juggernog Price** - The price to buy the Quick Revive Perk. (Default: 2500)
 * **Electric Cherry Price** - The price to buy the Electric Cherry Perk. (Default: 2000)
-* **Trap Price** - The price to activate the trap. (Default: 1500)
 * **Pack A Punch Price** - The price to upgrade your weapon. (Default: 5000)
 * **Challenge Machine Price** - The price to activate a challenge from the machine. (Default: 600)
 
