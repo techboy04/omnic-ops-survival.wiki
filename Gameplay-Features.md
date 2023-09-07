@@ -25,25 +25,31 @@ Points Range: # - #
 
 # Mysterybox
 The mystery box contains a random list of heroes/weapons to get. The mystery box costs 950 points or whatever is specified.
-As of version 1.0, the mystery box has only one location and will not move.
-The teddy bear is replaced by the character you are playing as saying Sorry.
+You will not get the hero you are playing as nor the maps buildable hero
 
 # Perks
 There are a total of 4 perks on the map.
-* Quick Revive - Your health will regenerate every few seconds.
+* Quick Revive - Faster revive, and you get more health regen
 * Electric Cherry - Freeze enemies around you when you reload.
 * Staminup - Increase your walk speed by 50%
 * Juggernog - Increase your health by 150%
-* Pack A Punch - Upgrades your weapon with double ammo and double damage. This perk wears off when you get a new weapon or die if the death cause is set to **Back to Starter** instead of the default **Keep Weapon**.
+* Pack A Punch - Upgrades your weapon with double ammo and double damage.
+
+Each perk has tiers that gain a a little more each upgrade. The default limit is 5.
 
 **SOLO ONLY PERK**
-* Self Revives - Your respawn time is set to 5 seconds instead of 30. During that time period, if your entire team dies, self revives will prevent the game from ending.
+* Self Revives - You automatically self revive once you go down
 
 # Deaths
-If you die, you lose your last bought perk (or your entire perk selection depending on the setting), and if you have a self revive, you will automatically use up the self revive. When you respawn you are immune for 10 seconds.
+If you die, you are downed, during this downed state you lose your perks depending on which setting you choose. Once the downed state expires, you cannot respawn until the next wave.
+
+# Revive Mechanic
+Players can revive downed players, the game will end if everyone is downed/dead.
+If you fall off or die outside the barrier, you will teleport back inside.
+Once you get revived, you send an explosion to kill nearby enemies to get back on your feet.
 
 # Powerups
-Powerups are obtainable at the Challenge station or randomly. When picked up will activate for a certain amount of time, by default, 60 seconds.
+Powerups are obtainable at the Challenge station. When picked up will activate for a certain amount of time, by default, 60 seconds.
 * Deathmachine - Unlimited ammo
 * God mode - No damage from enemies
 * Firesale - Box prices change from their set price to 10 points
@@ -58,9 +64,10 @@ Special waves contain many different changes into gameplay within the wave.
 # Enemies
 Enemies at the start will be 5 but after the first wave, more enemies will spawn increasing the difficulty
 Every wave the enemies health will increase as well as the amount that spawns and the damage dealt
+As you progress through more waves, more enemy types will be unlocked (depending on your setting)
 
 # Points
 You gain points for every damage and kill. Every damage gives you 10 points and every kill gives you 150 points. With this, some heroes/weapons have a better advantage than others.
 
 # Barrier
-Every map has a barrier, if you are outside the barrier you have 5 seconds to return back or else you will be killed. Death will count against your self-revives if you have one.
+Every map has a barrier, if you are outside the barrier you slowly lose health, during this process you cannot use your abilities or heal
