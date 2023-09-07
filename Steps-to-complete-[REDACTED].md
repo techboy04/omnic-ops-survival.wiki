@@ -11,3 +11,22 @@
 - Once the boss is killed, the game will end in a victory.
   
 </details>
+
+<details>
+  <summary>Side Quest - Buildable Hero and Fully Upgrade</summary>
+  
+- Find three sparkles which are parts of each hero
+- Find the blue workbench and build your hero
+- Once you grab the hero, upgrade it until you reach max
+- You can now shoot missiles
+  
+</details>
+
+<details>
+  <summary>Side Quest - Secret Blizzard World Portal</summary>
+  
+- Get enough health to go outside the barrier
+- Find a portal, it near Point A
+- Walk into the portal
+  
+</details>
